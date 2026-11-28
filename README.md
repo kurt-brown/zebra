@@ -1,3 +1,5 @@
+REPLACED BY ZEBRASIGN https://github.com/kurt-brown/ZebraSign/
+ 
  # ZebraSign: an app for creating and verifying ring signatures
 ![](zebra_desktop/zebra_head.png)
 
